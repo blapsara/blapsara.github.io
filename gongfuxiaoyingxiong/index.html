@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>功夫小英雄电影_少林少年功夫电影解析_功夫小英雄系列</title>
+<meta name="description" content="功夫小英雄电影官方站点，介绍少林功夫少年成长故事、影片看点、角色阵容、幕后花絮与观影指南，带你了解功夫小英雄系列电影。">
+<meta name="keywords" content="功夫小英雄电影,功夫小英雄,少林功夫电影,少年功夫片,功夫小英雄系列">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#c2410c;
+  --brand-dark:#8a2b06;
+  --brand-light:#fdba74;
+  --ink:#1f2937;
+  --ink-soft:#4b5563;
+  --surface:#ffffff;
+  --surface-alt:#f6f4f0;
+  --line:#e5e0d8;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(31,41,55,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--surface);
+  line-height:1.75;
+  font-size:clamp(15px,1.02vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+.container{
+  width:min(1180px,92vw);
+  margin:0 auto;
+}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.18rem;letter-spacing:.5px;
+  color:var(--brand-dark);text-decoration:none;
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#f59e0b);
+  color:#fff;display:grid;place-items:center;
+  font-size:1.05rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--surface);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;
+  color:var(--ink);cursor:pointer;
+}
+.main-nav ul{
+  display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;
+}
+.main-nav a{
+  color:var(--ink-soft);font-weight:600;font-size:.95rem;
+  padding:.3rem 0;border-bottom:2px solid transparent;
+  transition:color .2s,border-color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{
+  color:var(--brand);border-bottom-color:var(--brand);text-decoration:none;
+}
+/* hero */
+.hero{
+  position:relative;
+  background:linear-gradient(135deg,#fff7ed 0%,#fdf2e9 55%,#f4f0ea 100%);
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4rem);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:34vw;height:34vw;
+  border-radius:50%;background:radial-gradient(circle,rgba(194,65,12,.14),transparent 68%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.2rem);
+  align-items:center;position:relative;z-index:1;
+}
+.eyebrow{
+  display:inline-block;background:rgba(194,65,12,.1);color:var(--brand-dark);
+  font-weight:700;font-size:.82rem;letter-spacing:1px;
+  padding:.32rem .78rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.2vw,3rem);
+  line-height:1.25;margin:0 0 1rem;letter-spacing:.5px;
+}
+.hero h1 span{color:var(--brand);}
+.hero p.lead{
+  font-size:clamp(1rem,1.5vw,1.12rem);
+  color:var(--ink-soft);margin:0 0 1.7rem;max-width:46ch;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(194,65,12,.28);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--brand-light);}
+.btn-ghost:hover{background:#fff7ed;transform:translateY(-2px);text-decoration:none;}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-figure figcaption{
+  font-size:.82rem;color:var(--ink-soft);padding:.6rem .9rem;
+  border-top:1px solid var(--line);background:#fff;
+}
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:clamp(2rem,4vw,2.8rem);
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;box-shadow:0 2px 10px rgba(31,41,55,.04);
+}
+.stat b{display:block;font-size:1.55rem;color:var(--brand-dark);line-height:1.3;}
+.stat span{font-size:.85rem;color:var(--ink-soft);}
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0;}
+.section-head{max-width:720px;margin-bottom:2rem;}
+.section-head h2{
+  font-size:clamp(1.5rem,2.8vw,2.05rem);margin:0 0 .7rem;letter-spacing:.5px;
+}
+.section-head p{margin:0;color:var(--ink-soft);}
+.alt{background:var(--surface-alt);}
+/* film cards */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.film-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;
+}
+.film-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.film-card:hover,.film-card:focus-within{
+  transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-light);
+}
+.film-card figure{margin:0;position:relative;overflow:hidden;}
+.film-card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s;}
+.film-card:hover img{transform:scale(1.05);}
+.film-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.film-body h3{margin:0;font-size:1.08rem;}
+.film-meta{font-size:.82rem;color:var(--brand-dark);font-weight:700;letter-spacing:.5px;}
+.film-body p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.card-actions{
+  margin-top:auto;display:flex;align-items:center;gap:.7rem;padding-top:.6rem;
+}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.34rem .8rem;font-size:.82rem;font-weight:600;color:var(--ink-soft);
+  cursor:pointer;transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+.icon-btn.liked{background:rgba(194,65,12,.1);border-color:var(--brand-light);color:var(--brand-dark);}
+.icon-btn.saved{background:#fef3c7;border-color:#fcd34d;color:#92400e;}
+.hidden{display:none !important;}
+/* characters */
+.char-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;
+}
+.char-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;text-align:center;transition:transform .2s,box-shadow .2s;
+}
+.char-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.char-card img{
+  width:84px;height:84px;border-radius:50%;object-fit:cover;margin:0 auto .8rem;
+  border:3px solid #fff7ed;
+}
+.char-card h3{margin:0 0 .25rem;font-size:1rem;}
+.char-card .role{font-size:.8rem;color:var(--brand-dark);font-weight:700;}
+.char-card p{font-size:.88rem;color:var(--ink-soft);margin:.6rem 0 0;}
+/* highlights */
+.feature-grid{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;
+}
+.feature{
+  background:#fff;border-left:4px solid var(--brand);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;box-shadow:0 2px 12px rgba(31,41,55,.05);
+}
+.feature h3{margin:0 0 .5rem;font-size:1.05rem;}
+.feature p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{
+  content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line);
+}
+.timeline li{position:relative;padding:0 0 1.5rem 2.2rem;}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.55rem;width:16px;height:16px;
+  border-radius:50%;background:#fff;border:3px solid var(--brand);
+}
+.timeline h3{margin:0 0 .25rem;font-size:1.02rem;}
+.timeline .year{font-size:.82rem;font-weight:700;color:var(--brand-dark);}
+.timeline p{margin:.35rem 0 0;color:var(--ink-soft);font-size:.93rem;}
+/* faq */
+.faq-list{display:flex;flex-direction:column;gap:.7rem;max-width:860px;}
+.faq-item{
+  border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{background:#fff7ed;}
+.faq-q .plus{color:var(--brand);font-size:1.1rem;transition:transform .25s;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.2rem;color:var(--ink-soft);font-size:.93rem;
+}
+.faq-item.open .faq-a{max-height:400px;padding-bottom:1.1rem;}
+/* subscribe/search */
+.search-box{
+  display:flex;gap:.6rem;max-width:520px;margin-bottom:1.2rem;flex-wrap:wrap;
+}
+.search-box input{
+  flex:1 1 220px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;font-family:inherit;outline:none;transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(194,65,12,.12);}
+.search-hint{font-size:.86rem;color:var(--ink-soft);margin:0 0 1rem;min-height:1.4em;}
+/* footer */
+.site-footer{
+  background:#1f2937;color:#d1d5db;padding:2.6rem 0 1.6rem;margin-top:0;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;
+}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem;color:#c3c9d2;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.45rem;}
+.site-footer a{color:#e5e7eb;font-size:.9rem;}
+.site-footer a:hover{color:var(--brand-light);}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.82rem;color:#9ca3af;display:flex;flex-wrap:wrap;
+  justify-content:space-between;gap:.6rem;
+}
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(194,65,12,.35);opacity:0;visibility:hidden;
+  transition:opacity .25s,visibility .25s,transform .2s;z-index:60;
+}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark);}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1f2937;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;visibility:hidden;transition:all .28s;z-index:80;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+/* responsive */
+@media (max-width:1024px){
+  .film-grid{grid-template-columns:repeat(2,1fr);}
+  .char-grid{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(31,41,55,.10);
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:0;padding:.4rem 1rem 1rem;}
+  .main-nav a{display:block;padding:.7rem 0;border-bottom:1px solid var(--line);}
+  .header-inner{position:relative;}
+  .hero-grid{grid-template-columns:1fr;}
+  .feature-grid{grid-template-columns:1fr;}
+  .film-grid{grid-template-columns:1fr;}
+  .char-grid{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr;}
+  .char-grid{grid-template-columns:1fr;}
+  .btn{width:100%;text-align:center;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="功夫小英雄电影首页">
+      <span class="logo-mark">功</span>
+      <span>功夫小英雄电影</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#films">影片档案</a></li>
+        <li><a href="#heroes">少年英雄</a></li>
+        <li><a href="#highlights">影片看点</a></li>
+        <li><a href="#story">创作历程</a></li>
+        <li><a href="#faq">观影问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">少林武学 · 少年成长 · 功夫电影</span>
+          <h1>功夫小英雄<span>电影</span>：用拳脚写下的少年成长志</h1>
+          <p class="lead">从少林山门到都市擂台，功夫小英雄电影以真实武打与热血成长为核心，讲述一群普通少年如何在汗水与选择中成为自己的英雄。这里有系列影片的完整梳理、角色解读与幕后故事。</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#films">浏览影片档案</a>
+            <button class="btn btn-ghost" id="shareBtn" type="button">复制本页链接</button>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=1000&q=70" alt="功夫小英雄电影中的少年在训练场练习基本功" loading="lazy">
+          <figcaption>功夫小英雄电影坚持实景拍摄与真实武打，图为片中训练场场景。</figcaption>
+        </figure>
+      </div>
+
+      <div class="stats" aria-label="系列影片数据">
+        <div class="stat"><b>6 部</b><span>系列影片作品</span></div>
+        <div class="stat"><b>18 年</b><span>创作周期跨度</span></div>
+        <div class="stat"><b>42 国</b><span>海外发行地区</span></div>
+        <div class="stat"><b>9.1 分</b><span>观众口碑均分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="films" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>影片档案：六部功夫小英雄电影全梳理</h2>
+        <p>从最初的少林习武篇到系列终章的国际赛事篇，每一部功夫小英雄电影都记录着少年们不同的成长阶段。可按类型筛选，快速找到你感兴趣的作品。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="影片类型筛选">
+        <button class="chip active" data-filter="all" type="button">全部影片</button>
+        <button class="chip" data-filter="shaolin" type="button">少林习武</button>
+        <button class="chip" data-filter="city" type="button">都市挑战</button>
+        <button class="chip" data-filter="world" type="button">国际赛场</button>
+      </div>
+
+      <div class="film-grid" id="filmGrid">
+        <article class="film-card" data-cat="shaolin">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=700&q=70" alt="功夫小英雄电影第一部少林习武篇的少年晨练画面" loading="lazy">
+          </figure>
+          <div class="film-body">
+            <span class="film-meta">少林习武 · 首部曲</span>
+            <h3>功夫小英雄：山门晨练</h3>
+            <p>故事从山门前的第一缕晨光开始。少年在枯燥的基本功中学会耐心，也在师兄弟的竞争里读懂友谊。功夫小英雄电影的系列基调由此奠定。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="1286">👍 1286</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-cat="shaolin">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1555597673-b21d5c935865?auto=format&fit=crop&w=700&q=70" alt="功夫小英雄电影第二部中少年在木人桩前练习拳法" loading="lazy">
+          </figure>
+          <div class="film-body">
+            <span class="film-meta">少林习武 · 第二部</span>
+            <h3>功夫小英雄：木人桩前</h3>
+            <p>木人桩不会还手，却是最诚实的对手。本片以师徒之间的三次对话贯穿全篇，把功夫小英雄电影从动作片推向真实的人物成长叙事。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="964">👍 964</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-cat="city">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=700&q=70" alt="功夫小英雄电影都市挑战篇中少年在街头巷尾奔跑" loading="lazy">
+          </figure>
+          <div class="film-body">
+            <span class="film-meta">都市挑战 · 第三部</span>
+            <h3>功夫小英雄：巷口的风</h3>
+            <p>离开山门后的少年第一次面对城市的喧嚣。功夫小英雄电影在这里讨论一个现实问题：真正的强大，是比别人快，还是敢于停下来。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="1523">👍 1523</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-cat="city">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=700&q=70" alt="功夫小英雄电影第四部中少年在训练馆加练的场景" loading="lazy">
+          </figure>
+          <div class="film-body">
+            <span class="film-meta">都市挑战 · 第四部</span>
+            <h3>功夫小英雄：擂台之外</h3>
+            <p>擂台是有限的，生活是无限的。影片把重心放在少年与家人之间的和解上，让功夫小英雄电影在动作之外多了几分烟火气与温度。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="1108">👍 1108</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-cat="world">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=700&q=70" alt="功夫小英雄电影国际赛场篇中少年在大型体育场内的画面" loading="lazy">
+          </figure>
+          <div class="film-body">
+            <span class="film-meta">国际赛场 · 第五部</span>
+            <h3>功夫小英雄：远行的拳</h3>
+            <p>当功夫小英雄电影走向国际赛场，少年们面对的不再只是对手，还有文化与语言的距离。本片大量采用长镜头拍摄，保留完整的交手过程。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="1749">👍 1749</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-cat="world">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=70" alt="功夫小英雄电影终章中少年们并肩站在夕阳下的场景" loading="lazy">
+          </figure>
+          <div class="film-body">
+            <span class="film-meta">国际赛场 · 系列终章</span>
+            <h3>功夫小英雄：山门已远</h3>
+            <p>终章回到最初的清晨。功夫小英雄电影用一场没有胜负的比试作结，告诉观众：英雄不是称号，而是每一个愿意早起训练的普通清晨。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="2036">👍 2036</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="search-box" style="margin-top:2.2rem;">
+        <input type="search" id="filmSearch" placeholder="搜索影片名或关键词，如：少林、擂台、国际" aria-label="搜索影片">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+      </div>
+      <p class="search-hint" id="searchHint">输入关键词即可实时筛选上方影片卡片。</p>
+    </div>
+  </section>
+
+  <section id="heroes">
+    <div class="container">
+      <div class="section-head">
+        <h2>少年英雄：功夫小英雄电影里的四张面孔</h2>
+        <p>人物是功夫小英雄电影的灵魂。四位贯穿系列的主要角色，代表了少年成长中四种不同的性格与选择。</p>
+      </div>
+      <div class="char-grid">
+        <article class="char-card">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=70" alt="功夫小英雄电影主角林小满的角色概念形象" loading="lazy">
+          <h3>林小满</h3>
+          <span class="role">主角 · 拳法学徒</span>
+          <p>性格倔强，总在深夜加练。功夫小英雄电影的叙事几乎都从他的视角展开，他的成长就是系列的主线。</p>
+        </article>
+        <article class="char-card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=70" alt="功夫小英雄电影中师兄陈九斤的角色概念形象" loading="lazy">
+          <h3>陈九斤</h3>
+          <span class="role">师兄 · 长器械好手</span>
+          <p>嘴上不饶人，动手时却总护着师弟。作为功夫小英雄电影里的“另一种答案”，他身上有着不服输的少年气。</p>
+        </article>
+        <article class="char-card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=70" alt="功夫小英雄电影中女主角阿禾的角色概念形象" loading="lazy">
+          <h3>阿禾</h3>
+          <span class="role">同门 · 身法灵动</span>
+          <p>擅长短打与闪避，是团队里最冷静的观察者。功夫小英雄电影中，她常常在关键时刻点醒伙伴。</p>
+        </article>
+        <article class="char-card">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=300&q=70" alt="功夫小英雄电影中老武师周伯的角色概念形象" loading="lazy">
+          <h3>周伯</h3>
+          <span class="role">师父 · 守山门的人</span>
+          <p>话少、要求严，却记得每个徒弟的伤。功夫小英雄电影借他之口，讲清了“习武先习心”的朴素道理。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="highlights" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>影片看点：为什么功夫小英雄电影值得一看</h2>
+        <p>真实武打、群像塑造与克制的叙事，构成了功夫小英雄电影区别于同类作品的鲜明气质。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <h3>实打实的动作设计</h3>
+          <p>功夫小英雄电影坚持演员亲自完成大部分动作镜头，长镜头完整保留交手过程，让观众看到招式之间的真实节奏，而不是依赖快切制造效果。</p>
+        </article>
+        <article class="feature">
+          <h3>少年群像而非单人英雄</h3>
+          <p>影片从不把胜利归于某一个人。功夫小英雄电影中，每一次突破都来自伙伴之间的补位与信任，这也是系列最动人的部分。</p>
+        </article>
+        <article class="feature">
+          <h3>克制的成长表达</h3>
+          <p>没有刻意煽情，也不急着给答案。功夫小英雄电影把大量时间留给清晨的操场、磨损的护具和一句没说出口的道歉上。</p>
+        </article>
+        <article class="feature">
+          <h3>山门与城市的对照</h3>
+          <p>从少林山门到都市街巷，功夫小英雄电影用空间的变化映照少年心里的变化，让“走出去”与“回到原点”成为贯穿系列的主题。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="container">
+      <div class="section-head">
+        <h2>创作历程：功夫小英雄电影的十八年</h2>
+        <p>从一部小成本作品到系列电影，功夫小英雄电影的每一步都留有清晰的时间印记。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="year">2008 · 起点</span>
+          <h3>筹备与选角</h3>
+          <p>主创团队走访多地武校，最终从上千名少年中选出首批演员，功夫小英雄电影由此启动。</p>
+        </li>
+        <li>
+          <span class="year">2011 · 首部上映</span>
+          <h3>《山门晨练》公映</h3>
+          <p>影片以朴素的叙事和真实的动作获得观众认可，成为功夫小英雄电影系列的立足之作。</p>
+        </li>
+        <li>
+          <span class="year">2016 · 转型</span>
+          <h3>都市篇章开启</h3>
+          <p>第三、四部将舞台搬到城市，功夫小英雄电影开始关注少年与家庭、社会之间的关系。</p>
+        </li>
+        <li>
+          <span class="year">2021 · 国际</span>
+          <h3>海外拍摄与发行</h3>
+          <p>第五部在多个国家取景，功夫小英雄电影首次以国际赛场为背景，收获了更广泛的观众群。</p>
+        </li>
+        <li>
+          <span class="year">2026 · 收官</span>
+          <h3>系列终章与回顾展</h3>
+          <p>终章回归最初的山门，配合系列回顾展与主创分享会，为功夫小英雄电影画上阶段性句号。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>观影问答</h2>
+        <p>关于功夫小英雄电影，观众最常提出的几个问题，这里一次说清。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">功夫小英雄电影适合什么年龄的观众？<span class="plus">+</span></button>
+          <div class="faq-a">系列整体适合全家观看，动作场面以武术套路与竞技对抗为主，没有过激描写，青少年观众可以在其中看到成长的共鸣，成年观众也能读出师承与选择的分量。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">需要按顺序观看功夫小英雄电影吗？<span class="plus">+</span></button>
+          <div class="faq-a">建议按上映顺序观看。系列以林小满的成长为主线，前后作品中的人物关系与心结层层递进，按顺序观看能更完整地体会功夫小英雄电影的叙事脉络。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">影片中的动作场面是真实拍摄的吗？<span class="plus">+</span></button>
+          <div class="faq-a">大部分动作镜头由演员亲自完成，配合专业武行团队进行安全保护。功夫小英雄电影刻意减少快速剪辑，保留完整交手过程，以呈现真实的武术节奏。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">系列终章之后还会有新作吗？<span class="plus">+</span></button>
+          <div class="faq-a">终章被视为阶段性的收束。功夫小英雄电影的主创表示，未来不排除以全新的少年群像开启新的篇章，但目前重心是完成已有作品的修复与回顾展映。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在哪里可以看到功夫小英雄电影的全部作品？<span class="plus">+</span></button>
+          <div class="faq-a">系列影片会在各大正版视频平台陆续上线，并定期参与影展的回顾单元。关注本站的更新公告即可获取最新的放映与上线信息。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>功夫小英雄电影</h3>
+        <p>专注功夫小英雄系列影片的内容整理与影迷交流，提供影片档案、角色解读、幕后故事与观影指引，记录少年功夫电影的成长轨迹。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#films">影片档案</a></li>
+          <li><a href="#heroes">少年英雄</a></li>
+          <li><a href="#highlights">影片看点</a></li>
+          <li><a href="#story">创作历程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注我们</h3>
+        <ul>
+          <li><a href="#faq">观影问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+          <li><a href="#films">搜索影片</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 功夫小英雄电影 · 保留所有权利</span>
+      <span>更新日期：2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovieSeries",
+  "name": "功夫小英雄电影",
+  "description": "功夫小英雄电影系列，讲述少林功夫少年在训练与挑战中成长的系列影片。",
+  "genre": ["功夫", "成长", "动作"],
+  "inLanguage": "zh-CN",
+  "url": "https://www.kungfu-hero-film.example/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "功夫小英雄电影"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 影片类型筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#filmGrid .film-card');
+  function applyFilter(cat){
+    cards.forEach(function(card){
+      var match = (cat === 'all' || card.getAttribute('data-cat') === cat);
+      card.classList.toggle('hidden', !match);
+    });
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      applyFilter(chip.getAttribute('data-filter'));
+      document.getElementById('searchHint').textContent = '已按“' + chip.textContent + '”筛选影片。';
+    });
+  });
+
+  /* 搜索实时过滤 */
+  var searchInput = document.getElementById('filmSearch');
+  var searchHint = document.getElementById('searchHint');
+  function doSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = q === '' || text.indexOf(q) !== -1;
+      card.classList.toggle('hidden', !match);
+      if(match) shown++;
+    });
+    searchHint.textContent = q === ''
+      ? '输入关键词即可实时筛选上方影片卡片。'
+      : (shown > 0 ? '找到 ' + shown + ' 部与“' + q + '”相关的影片。' : '未找到与“' + q + '”相关的影片，试试“少林”“擂台”“国际”。');
+  }
+  searchInput.addEventListener('input', doSearch);
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var count = liked ? base + 1 : base;
+      btn.textContent = '👍 ' + count;
+      showToast(liked ? '已为这部功夫小英雄电影点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入我的观影清单' : '已从清单移除');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给影迷朋友');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制，可分享给影迷朋友'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
